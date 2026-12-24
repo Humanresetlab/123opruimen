@@ -55,7 +55,7 @@ def schrijf(pad, s):
 licht, B = logo("#ffffff", GROEN, INKT)
 donker, _ = logo(INKT, DIEP, "#ffffff")
 B = round(B + 3)
-schrijf("logo.svg", svg(licht, B, 96, "123 Opruimen"))
+schrijf("logo-123.svg", svg(licht, B, 96, "123 Opruimen"))
 schrijf("logo-donker.svg", svg(donker, B, 96, "123 Opruimen"))
 schrijf("favicon.svg", svg(f'<rect width="100" height="100" rx="22" fill="{INKT}"/><g transform="translate(14 16) scale(.72)">{beeldmerk()}</g>', 100, 100, "123 Opruimen"))
 

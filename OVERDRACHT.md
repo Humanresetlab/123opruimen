@@ -24,13 +24,14 @@ De site draait op Vercel, project `123opruimen`, en rolt uit vanaf `main`.
 Zonder instellingen draait een preview in testmodus. Productie zonder instellingen weigert aanvragen en toont telefoon en WhatsApp.
 
 ## Open
-- `SMTP_PASSWORD` en `CAPTCHA_SECRET` (lange willekeurige tekst): Paul zet deze zelf in Vercel, alleen voor Production. Daarna is een nieuwe uitrol nodig. Tot dan toont `/aanvraag` WhatsApp en telefoon in plaats van het formulier.
-- Echte verzending testen met verzonnen gegevens.
 - Bewaartermijn: de privacypagina noemt nog geen vast aantal maanden.
+- Onafhankelijke review door GPT is niet gedaan.
 
 ## Bekende beperkingen
 - De teller van aanvragen per bezoeker (10 per 10 minuten) en de blokkade op hergebruik van een captcha gelden per serverinstantie. Een harde grens vraagt een betaalde firewallregel van Vercel.
 - 123opruimen.nl heeft geen SPF- of DMARC-record.
+
+- Gebruik de namen `styles.css`, `script.js` en `logo.svg` niet opnieuw in `public/`. De oude site gebruikte die, en browsers van eerdere bezoekers kunnen de oude versie nog bewaren.
 
 ## Terugdraaien
 Herstel in Vercel de vorige deployment, of draai de mergecommit terug. De oude statische site staat in Git op commit `52d3aa3985517e5a8cfa29ab0abc21d4bc7d7b6b`.
