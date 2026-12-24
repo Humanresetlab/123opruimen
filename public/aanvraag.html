@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aanvraag doen | 123 Opruimen</title>
+<meta name="description" content="Doe een vrijblijvende aanvraag bij 123 Opruimen. Vóór 12:00 aangevraagd? Op werkdagen dezelfde dag antwoord.">
+<link rel="canonical" href="https://123opruimen.nl/aanvraag">
+<meta property="og:url" content="https://123opruimen.nl/aanvraag">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:site_name" content="123 Opruimen">
+<meta property="og:title" content="Aanvraag doen | 123 Opruimen">
+<meta property="og:description" content="Doe een vrijblijvende aanvraag bij 123 Opruimen. Vóór 12:00 aangevraagd? Op werkdagen dezelfde dag antwoord.">
+<meta property="og:image" content="https://123opruimen.nl/img/deelafbeelding.png">
+<meta property="og:image:alt" content="123 Opruimen: opruimen, opslag en kleine verhuizingen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e1310">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script src="/site.js" type="module"></script>
+<link rel="stylesheet" href="/vendor/altcha.css">
+<script src="/aanvraag.js" type="module"></script>
+</head>
+<body>
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+<header class="kop">
+<div class="wrap">
+<a class="merk" href="/"><img src="/logo.svg" alt="123 Opruimen, naar de homepage" width="464" height="96"></a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="nav" id="nav" aria-label="Hoofdnavigatie">
+<a href="/#diensten">Diensten</a>
+<a href="/#werkwijze">Werkwijze</a>
+<a href="/#over-ons">Over ons</a>
+<a href="/#contact">Contact</a>
+<a class="knop klein" href="/aanvraag">Aanvraag doen</a>
+</nav>
+</div>
+</header>
+<main id="inhoud">
+<div class="wrap pagina aanvraag">
+<div>
+<div id="invullen">
+<div class="intro"><h1>Vertel ons wat er moet gebeuren</h1><p>Je aanvraag is vrijblijvend. Vóór 12:00 aangevraagd? Op werkdagen krijg je dezelfde dag antwoord.</p></div>
+<noscript><p class="melding">Het formulier heeft JavaScript nodig. Bel 024 234 0555 of mail naar info@123opruimen.nl.</p></noscript>
+<form class="formulier" id="formulier" method="post" action="/api/aanvraag" novalidate>
+<p class="testbalk breed" id="testbalk" hidden>Testversie: je kunt alles proberen, er wordt geen mail verstuurd.</p>
+<div class="veld"><label for="naam">Naam</label><input id="naam" name="naam" type="text" autocomplete="name" maxlength="100" required aria-describedby="fout-naam"><p class="foutje" id="fout-naam"></p></div>
+<div class="veld"><label for="telefoon">Telefoon</label><input id="telefoon" name="telefoon" type="tel" autocomplete="tel" maxlength="30" required aria-describedby="fout-telefoon"><p class="foutje" id="fout-telefoon"></p></div>
+<div class="veld"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required aria-describedby="fout-email"><p class="foutje" id="fout-email"></p></div>
+<div class="veld"><label for="plaats">Plaats <small>(niet verplicht)</small></label><input id="plaats" name="plaats" type="text" autocomplete="address-level2" maxlength="100" aria-describedby="fout-plaats"><p class="foutje" id="fout-plaats"></p></div>
+<div class="veld breed"><label for="dienst">Soort opdracht</label><select id="dienst" name="dienst" required aria-describedby="fout-dienst"><option value="">Maak een keuze</option><option>Woningontruiming</option><option>Kleine verhuizing en verhuishulp</option><option>Opslag</option><option>Meubeltransport</option><option>Opruimservice</option><option>Afvoer en recycling</option><option>Spoedopdracht</option><option>Anders</option></select><p class="foutje" id="fout-dienst"></p></div>
+<div class="veld breed"><label for="omschrijving">Omschrijving</label><textarea id="omschrijving" name="omschrijving" rows="5" minlength="5" maxlength="3000" required aria-describedby="fout-omschrijving"></textarea><p class="foutje" id="fout-omschrijving"></p></div>
+<div class="pot" aria-hidden="true"><label>Laat dit veld leeg<input name="website" tabindex="-1" autocomplete="off"></label></div>
+<div class="veld akkoord breed"><label for="akkoord"><input id="akkoord" name="akkoord" type="checkbox" required aria-describedby="fout-akkoord"><span>Jullie mogen mijn gegevens gebruiken om contact op te nemen over deze aanvraag. Lees de <a href="/privacy">privacyverklaring</a>.</span></label><p class="foutje" id="fout-akkoord"></p></div>
+<div class="breed"><altcha-widget name="altcha"></altcha-widget><p class="foutje" id="fout-captcha" role="alert"></p></div>
+<div class="melding breed" id="melding" role="alert" hidden><p></p><p><a href="tel:+31242340555">Bel 024 234 0555</a> of <a href="https://wa.me/31687878472?text=Hallo%20123%20Opruimen%2C%20ik%20heb%20een%20vraag%20over%20een%20opdracht." target="_blank" rel="noopener">stuur een WhatsApp</a>.</p></div>
+<div class="breed"><button class="knop" type="submit">Aanvraag versturen</button></div>
+</form>
+</div>
+<div class="klaar" id="dicht" hidden><h1>Vertel ons wat er moet gebeuren</h1><p>Stuur je aanvraag via WhatsApp, met foto's als je die hebt. Bellen of mailen kan ook. Vóór 12:00 aangevraagd? Op werkdagen krijg je dezelfde dag antwoord.</p><div class="knoppen"><a class="knop" href="https://wa.me/31687878472?text=Hallo%20123%20Opruimen%2C%20ik%20heb%20een%20vraag%20over%20een%20opdracht." target="_blank" rel="noopener">WhatsApp ons</a><a class="knop lijn" href="tel:+31242340555">Bel 024 234 0555</a></div></div>
+<div class="klaar" id="klaar" hidden><h2 tabindex="-1">Je aanvraag is verstuurd</h2><p>Bedankt. Vóór 12:00 aangevraagd? Op werkdagen krijg je dezelfde dag antwoord. Foto's kun je alvast via WhatsApp sturen.</p><a class="knop" href="https://wa.me/31687878472?text=Hallo%20123%20Opruimen%2C%20ik%20heb%20een%20vraag%20over%20een%20opdracht." target="_blank" rel="noopener">Foto's sturen via WhatsApp</a></div>
+</div>
+<aside class="zij">
+<figure class="beeld"><img src="/img/contact.svg" alt="Vriendelijke medewerker met een headset" width="800" height="1000"></figure>
+<h2 class="sr">Direct contact</h2>
+<p>Liever direct contact? Dat kan ook.</p>
+<ul class="lijnen">
+<li><a href="tel:+31242340555">024 234 0555 <span>Bellen</span></a></li>
+<li><a href="https://wa.me/31687878472?text=Hallo%20123%20Opruimen%2C%20ik%20heb%20een%20vraag%20over%20een%20opdracht." target="_blank" rel="noopener">06 8787 8472 <span>Alleen WhatsApp</span></a></li>
+<li><a href="mailto:info@123opruimen.nl">info@123opruimen.nl <span>E-mail</span></a></li>
+</ul>
+</aside>
+</div>
+</main>
+<footer class="voet">
+<div class="wrap">
+<div class="kolommen">
+<div><img src="/logo.svg" alt="123 Opruimen" width="464" height="96" loading="lazy"><p>Opruimen, opslag, ontruimingen en kleine verhuizingen.</p></div>
+<div><h2>Contact</h2><ul>
+<li><a href="tel:+31242340555">024 234 0555</a></li>
+<li><a href="https://wa.me/31687878472?text=Hallo%20123%20Opruimen%2C%20ik%20heb%20een%20vraag%20over%20een%20opdracht." target="_blank" rel="noopener">WhatsApp: 06 8787 8472</a></li>
+<li><a href="mailto:info@123opruimen.nl">info@123opruimen.nl</a></li>
+</ul></div>
+<div><h2>Meer</h2><p><a href="/privacy">Privacyverklaring</a></p></div>
+</div>
+<div class="onder"><span>© 2026 123 Opruimen</span><a href="/aanvraag">Aanvraag doen</a></div>
+</div>
+</footer>
+</body>
+</html>
