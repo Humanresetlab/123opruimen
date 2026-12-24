@@ -1,31 +1,28 @@
 # 123 Opruimen
 
-Premium, responsive website voor **123opruimen.nl**.
+Website van **123opruimen.nl**: opruimen, opslag, ontruimingen en kleine verhuizingen. HTML, CSS en JavaScript zonder framework, met één serverroute voor het aanvraagformulier.
 
-## Website
+| Map | Inhoud |
+|---|---|
+| `public/` | Alles wat bezoekers kunnen openen |
+| `api/aanvraag.js` | Serverroute van het formulier |
+| `lib/` | Controle van velden, captcha en mail |
+| `scripts/` | Lokale testserver en de maker van logo en proefbeelden |
+| `tests/` | Automatische tests |
+| `docs/` | Beeldopdracht |
 
-De site is volledig statisch en bestaat uit:
+## Lokaal draaien
 
-- `index.html`
-- `styles.css`
-- `script.js`
-- `logo.svg`
+```bash
+npm ci
+npm test
+npm run dev   # http://localhost:3000
+```
 
-## Publiceren
+Zonder instellingen draait het formulier in testmodus en verstuurt het niets.
 
-De website kan rechtstreeks als statische site worden gepubliceerd via GitHub Pages, Hostinger of een andere webhost.
+## Instellingen in Vercel
 
-### Hostinger
+Alleen namen, nooit waarden in Git: `SMTP_PASSWORD` en `CAPTCHA_SECRET` (beide nodig), `SMTP_USER` en `NOTIFY_EMAIL` (niet verplicht, standaard info@123opruimen.nl).
 
-Upload de bestanden naar de document root van het domein, meestal `public_html`, of koppel deze GitHub-repository aan de hosting als automatische deployments beschikbaar zijn.
-
-### GitHub Pages
-
-Open **Settings → Pages**, kies **Deploy from a branch**, selecteer `main` en `/root`.
-
-## Contactgegevens
-
-- Telefoon: 024 234 0555
-- WhatsApp: 06 8787 8472
-- E-mail: info@123opruimen.nl
-- Alternatief: info@nexum247.nl
+Zie [OVERDRACHT.md](OVERDRACHT.md) voor de stand van zaken en [AGENTS.md](AGENTS.md) voor de werkafspraken.
