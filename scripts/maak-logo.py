@@ -1,4 +1,4 @@
-"""Maakt het logo, het favicon en de proefillustraties opnieuw aan.
+"""Maakt het logo, het favicon en de tekeningen opnieuw aan.
 
 Gebruik: pip install fonttools brotli && python3 scripts/maak-logo.py
 De letters worden omgezet naar vormen, zodat het logo overal gelijk is.
@@ -105,7 +105,7 @@ wagen = f'''<rect width="1200" height="720" fill="#dfeee4"/>
 <rect x="150" y="534" width="800" height="24" rx="6" fill="#26302a"/>{wiel(290)}{wiel(848)}
 {verhuisdoos(58, 540, 92, 76)}{verhuisdoos(70, 474, 72, 66)}
 {verhuizer(998, "#c98f64", "#2a1c14", True)}{verhuizer(1108, "#efc09a", "#7a4a25", False)}'''
-schrijf("img/proef-bakwagen.svg", svg(wagen, 1200, 720, "Getekende bakwagen van 123 Opruimen met twee verhuizers"))
+schrijf("img/bakwagen.svg", svg(wagen, 1200, 720, "Getekende bakwagen van 123 Opruimen met twee verhuizers"))
 contact = f'''<rect width="800" height="1000" fill="#dfeee4"/><circle cx="400" cy="470" r="330" fill="#c3dfcd"/>
 <path d="M210 520q-20-300 190-300t190 300l-40 120H250z" fill="#5a3520"/>
 <path d="M345 560h110v130H345z" fill="#dba47c"/>
@@ -117,7 +117,7 @@ contact = f'''<rect width="800" height="1000" fill="#dfeee4"/><circle cx="400" c
 <path d="M262 440q0-190 138-190t138 190" fill="none" stroke="{INKT}" stroke-width="16"/><rect x="244" y="420" width="36" height="84" rx="16" fill="{INKT}"/><rect x="520" y="420" width="36" height="84" rx="16" fill="{INKT}"/>
 <path d="M262 500q4 86 92 84" fill="none" stroke="{INKT}" stroke-width="9"/><rect x="346" y="574" width="38" height="18" rx="9" fill="{INKT}"/>
 <g transform="translate(520 850) scale(.75)">{beeldmerk("#159a43").replace(DIEP, "#ffffff")}</g>'''
-schrijf("img/proef-contact.svg", svg(contact, 800, 1000, "Getekende medewerker met headset"))
+schrijf("img/contact.svg", svg(contact, 800, 1000, "Getekende medewerker met headset"))
 kamer = f'''<rect width="1000" height="800" fill="#e6f1ea"/><rect y="620" width="1000" height="180" fill="#c9ab84"/><rect y="608" width="1000" height="14" fill="#fff"/>
 <path d="M0 680h1000M0 740h1000M180 622v58M520 622v58M820 622v58M340 680v60M690 680v60M120 740v60M560 740v60M880 740v60" stroke="#b8976d" stroke-width="3"/>
 <rect x="560" y="130" width="300" height="300" rx="6" fill="#fff"/><rect x="578" y="148" width="126" height="264" fill="#bfe3f2"/><rect x="716" y="148" width="126" height="264" fill="#bfe3f2"/>
@@ -125,4 +125,4 @@ kamer = f'''<rect width="1000" height="800" fill="#e6f1ea"/><rect y="620" width=
 <path d="M600 622l70-190h180l40 190z" fill="#fff" opacity=".25"/>
 {verhuisdoos(110, 500, 190, 150)}{verhuisdoos(130, 380, 150, 120)}{verhuisdoos(320, 540, 140, 110)}
 <path d="M690 660v-86q0-26 24-26h150q24 0 24 26v86z" fill="{DIEP}"/><rect x="668" y="600" width="240" height="66" rx="18" fill="{GROEN}"/><path d="M690 664v22M886 664v22" stroke="#0e1310" stroke-width="10" stroke-linecap="round"/>'''
-schrijf("img/proef-kamer.svg", svg(kamer, 1000, 800, "Getekende opgeruimde kamer met verhuisdozen"))
+schrijf("img/kamer.svg", svg(kamer, 1000, 800, "Getekende opgeruimde kamer met verhuisdozen"))

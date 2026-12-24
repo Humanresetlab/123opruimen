@@ -46,6 +46,13 @@ function bezig(aan) {
   knop.setAttribute("aria-busy", String(aan));
   knop.textContent = aan ? "Versturen..." : "Aanvraag versturen";
 }
+// Kan de server niet mailen, laat dan niemand voor niets een formulier invullen.
+const status = await fetch(API).then((r) => r.status, () => 0);
+if (status === 503) {
+  document.querySelector("#invullen").hidden = true;
+  document.querySelector("#dicht").hidden = false;
+}
+
 const LEEG = {
   naam: "Vul je naam in.", telefoon: "Vul een geldig telefoonnummer in.", email: "Vul een geldig e-mailadres in.",
   dienst: "Kies een soort opdracht.", omschrijving: "Omschrijf kort wat er moet gebeuren.",

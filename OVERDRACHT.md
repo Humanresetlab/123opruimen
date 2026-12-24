@@ -1,14 +1,15 @@
 # Overdracht, 24 december 2026
 
 ## Stand
-De nieuwe site staat op branch `feat/nieuwe-site` als proefversie. De huidige site op Hostinger is niet aangeraakt.
+De site draait op Vercel, project `123opruimen`, en rolt uit vanaf `main`.
 
 ## Besluiten van Paul (24 december 2026)
 - Informatieve site zonder producten; Mollie-vermeldingen vervallen.
 - Geen Resend. Een link naar een eenvoudig formulier met captcha, afgeleverd in info@123opruimen.nl.
 - Aanvraag vóór 12:00: dezelfde dag antwoord.
 - De huidige site blijft staan tot de nieuwe live is. Daarna mag de oude direct worden opgeruimd.
-- Professionele beelden: verhuizers met bakwagen en een vriendelijke medewerker bij contact. Nieuw logo "123 Opruimen", ook op de bakwagen.
+- Akkoord op de proefversie: de tekeningen blijven, foto's zijn niet nodig, bedrijfsgegevens komen niet op de site. Opdracht om de site definitief online te zetten en de oude te verwijderen.
+- Eerder besproken beelden: verhuizers met bakwagen en een vriendelijke medewerker bij contact. Nieuw logo "123 Opruimen", ook op de bakwagen.
 
 ## Aannames, door Paul te corrigeren
 - Opslag staat als zevende dienst op de site.
@@ -22,16 +23,14 @@ De nieuwe site staat op branch `feat/nieuwe-site` als proefversie. De huidige si
 
 Zonder instellingen draait een preview in testmodus. Productie zonder instellingen weigert aanvragen en toont telefoon en WhatsApp.
 
-## Open vóór livegang
-- Bedrijfsnaam, adres, KvK, btw en bewaartermijn: staan geel gemarkeerd in de voettekst en op `/privacy`.
-- `SMTP_PASSWORD` en `CAPTCHA_SECRET` (lange willekeurige tekst): Paul zet deze zelf in Vercel.
+## Open
+- `SMTP_PASSWORD` en `CAPTCHA_SECRET` (lange willekeurige tekst): Paul zet deze zelf in Vercel, alleen voor Production. Daarna is een nieuwe uitrol nodig. Tot dan toont `/aanvraag` WhatsApp en telefoon in plaats van het formulier.
 - Echte verzending testen met verzonnen gegevens.
-- Foto's in plaats van de getekende proefbeelden, zie `docs/BEELDOPDRACHT.md`.
-- Onafhankelijke review door GPT.
+- Bewaartermijn: de privacypagina noemt nog geen vast aantal maanden.
 
 ## Bekende beperkingen
 - De teller van aanvragen per bezoeker (10 per 10 minuten) en de blokkade op hergebruik van een captcha gelden per serverinstantie. Een harde grens vraagt een betaalde firewallregel van Vercel.
 - 123opruimen.nl heeft geen SPF- of DMARC-record.
 
 ## Terugdraaien
-Voor de merge: pull request sluiten. Na de merge: de mergecommit terugdraaien, of in Vercel de vorige deployment herstellen. Zolang het domein niet is omgezet, merkt de bezoeker er niets van.
+Herstel in Vercel de vorige deployment, of draai de mergecommit terug. De oude statische site staat in Git op commit `52d3aa3985517e5a8cfa29ab0abc21d4bc7d7b6b`.

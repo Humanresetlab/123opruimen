@@ -7,9 +7,8 @@ Website van **123opruimen.nl**: opruimen, opslag, ontruimingen en kleine verhuiz
 | `public/` | Alles wat bezoekers kunnen openen |
 | `api/aanvraag.js` | Serverroute van het formulier |
 | `lib/` | Controle van velden, captcha en mail |
-| `scripts/` | Lokale testserver en de maker van logo en proefbeelden |
+| `scripts/` | Lokale testserver en de maker van logo en tekeningen |
 | `tests/` | Automatische tests |
-| `docs/` | Beeldopdracht |
 
 ## Lokaal draaien
 

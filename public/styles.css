@@ -49,7 +49,6 @@ p{margin:0;text-wrap:pretty}
 .belofte strong{color:#fff}
 .beeld{position:relative;margin:0;border-radius:24px;overflow:hidden;background:var(--mint)}
 .beeld img{width:100%;height:100%;object-fit:cover}
-.proef{position:absolute;right:12px;top:12px;background:var(--inkt);color:#fff;font-size:.8125rem;font-weight:600;padding:5px 11px;border-radius:8px}
 
 .sectie{padding:96px 0}
 .sectie>.wrap>.intro{max-width:44rem;margin-bottom:44px}
@@ -91,7 +90,6 @@ p{margin:0;text-wrap:pretty}
 .voet a:hover,.voet a:active{color:var(--groen)}
 .voet ul{list-style:none;margin:0;padding:0}
 .voet .onder{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;margin-top:40px;padding-top:22px;border-top:1px solid #2b362f}
-.nog{background:#fff3bf;color:#4a3b00;padding:2px 8px;border-radius:6px;font-size:.9375rem}
 
 .pagina{padding:64px 0 96px}
 .aanvraag{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:start}
